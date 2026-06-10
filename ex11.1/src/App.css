@@ -1,0 +1,36 @@
+:root {
+  text-align: center;
+}
+
+.todo-form {
+  margin: 20px;
+}
+
+.todo-input {
+  margin-right: 5px;
+  border-radius: 5px;
+}
+
+.add-button {
+  border-radius: 5px;
+}
+
+.del-button {
+  border-radius: 5px;
+  color:white;
+  background-color: red;
+  border: none
+}
+
+.item-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.item-centered {
+  margin: 0;
+  font-size: 18px;
+}
